@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Information Form</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Information 🤓</h2>
+  <div class="container">
+    <div class="form-section">
+      
+      <label>Email address</label>
+      <input type="email" placeholder="rishabh@gmail.com">
+      <div class="error"></div>
+
+      <label>Full name</label>
+      <div class="row">
+        <input type="text" placeholder="First Name">
+        <input type="text" placeholder="Second Name">
+      </div>
+
+      <label>Address</label>
+      <div class="row">
+        <select>
+          <option>India</option>
+          <option>USA</option>
+          <option>France</option>
+          <option>Russia</option>
+        </select>
+        <select>
+          <option>Bihar</option>
+          <option>UP</option>
+          <option>MP</option>
+          <option>Jharkhand</option>
+        </select>
+      </div>
+      <input type="text" class="street-input" placeholder="Street">
+
+      <label>Hourly rate</label>
+      <div class="options">
+
+      </div>
+
+      <label>Choose your skills</label>
+      <div class="skills">
+        <select>
+          <option>Engineering</option>
+          <option>Architecture</option>
+          <option>printing </option>
+        </select>
+      
+      </div>
+    </div>
+
+    <div class="profile">
+      <input type="file" id="photo" name="photo" accept="image/*">
+      <label>Choose your interest</label>
+      <select>
+        <option>Science</option>
+        <option>Education</option>
+        <option>Art</option>
+        <option>Politics</option>
+        <option>Sport</option>
+        <option>Games</option>
+        <option>Animals</option>
+        <option>health</option>
+
+      </select>
+
+      <label class="gender-label">Gender</label>
+      <div class="gender">
+        <input type="radio" name="gender" id="m"><label for="m">Male</label>
+        <input type="radio" name="gender" id="f" checked><label for="f">Female</label>
+      </div>
+      
+
+      <button class="btn">Confirm</button>
+    </div>
+  </div>
+</body>
+</html>
